@@ -1,0 +1,14 @@
+*.o
+*.out
+mystery_binary
+patterns
+crackme1
+crackme2
+overflow1
+__pycache__/
+*.pyc
+.DS_Store
+
+INSTRUCTIONS.md
+specs/
+csec-raw-roadmap.md
