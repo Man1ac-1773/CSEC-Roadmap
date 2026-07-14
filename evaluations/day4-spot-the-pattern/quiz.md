@@ -10,5 +10,7 @@ sharing), identify which one is the if-else, which is the for loop, and which is
 loop, and point to the specific instruction(s) that gave it away (a comparison + conditional
 jump pattern vs. a loop-back jump target).
 
+Have to obfuscate names of function inside objdump output. 
+
 No separate answer key needed — reuses the same binary compiled moments earlier, so a mentor
 can just re-run `objdump -d patterns` live and check answers against the real source.
