@@ -2,7 +2,7 @@
 
 Ungraded, ~10 minutes, no computer needed. Given this snippet:
 
-​```c
+```c
 int inner(int x) {
     return x + 1;
 }
@@ -16,7 +16,7 @@ int main() {
     int result = outer(5);
     return result;
 }
-​```
+```
 
 Below are four stack-diagram states, shuffled. Number them in the order they actually occur
 during execution (1 = earliest):
